@@ -1,0 +1,103 @@
+{
+  "3106952276": {
+    "initial_total_glory": 32511,
+    "initial_weekly_glory": 0,
+    "started_at": 1796046178.2156324,
+    "history": [
+      {
+        "t": 1796046178,
+        "time": "19:43",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796046224,
+        "time": "19:43",
+        "total_glory": 32511,
+        "weekly_glory": 5550,
+        "weekly_gained": 5550,
+        "total_gained": 0
+      },
+      {
+        "t": 1796046286,
+        "time": "19:44",
+        "total_glory": 32511,
+        "weekly_glory": 5550,
+        "weekly_gained": 5550,
+        "total_gained": 0
+      },
+      {
+        "t": 1796046334,
+        "time": "19:45",
+        "total_glory": 32616,
+        "weekly_glory": 5655,
+        "weekly_gained": 5655,
+        "total_gained": 105
+      },
+      {
+        "t": 1796046356,
+        "time": "19:45",
+        "total_glory": 32826,
+        "weekly_glory": 5865,
+        "weekly_gained": 5865,
+        "total_gained": 315
+      },
+      {
+        "t": 1796046422,
+        "time": "19:47",
+        "total_glory": 32826,
+        "weekly_glory": 5865,
+        "weekly_gained": 5865,
+        "total_gained": 315
+      },
+      {
+        "t": 1796046469,
+        "time": "19:47",
+        "total_glory": 32826,
+        "weekly_glory": 5865,
+        "weekly_gained": 5865,
+        "total_gained": 315
+      },
+      {
+        "t": 1796046516,
+        "time": "19:48",
+        "total_glory": 32826,
+        "weekly_glory": 5865,
+        "weekly_gained": 5865,
+        "total_gained": 315
+      },
+      {
+        "t": 1796046550,
+        "time": "19:49",
+        "total_glory": 33141,
+        "weekly_glory": 6180,
+        "weekly_gained": 6180,
+        "total_gained": 630
+      },
+      {
+        "t": 1796046582,
+        "time": "19:49",
+        "total_glory": 33628,
+        "weekly_glory": 6667,
+        "weekly_gained": 6667,
+        "total_gained": 1117
+      }
+    ],
+    "last_info": {
+      "clan_id": "3106952276",
+      "clan_name": "AX-ROMJAN-YT",
+      "captain_uid": 1943142762,
+      "level": 4,
+      "capacity": 35,
+      "member_count": 12,
+      "slogan": "Welcome!",
+      "region": "BD",
+      "honor_points": 202649,
+      "total_glory": 33628,
+      "weekly_glory": 6667,
+      "next_reward_at": 1796594400
+    }
+  }
+}
